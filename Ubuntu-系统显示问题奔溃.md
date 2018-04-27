@@ -9,5 +9,11 @@
 2. 显示相关的软件受损或有问题，有lightdm、xorg等
 3. 相关配置有问题，如xorg配合的文件xorg.conf
 
-**查看进程**：进程树：`pstree`
-![pic](file:///home/steven/Desktop/111.png)
+**查看进程**：
+* 进程树：`pstree` 可以看到显示相关的依赖关系与进程是否启动
+* 查看NVIDIA相关信息`nvidia-smi`, 最下边可以看出xorg是否运行与显卡运行的程序，占用空间等信息
+
+### 问题解决
+卸载lightdm，重新安装，发现同时好像有安装gdm3，怀疑这两种负责显示的插件有冲突，所以卸载gdm3，重新安装lightdm，重启，好了。
+
+
