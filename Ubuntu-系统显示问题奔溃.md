@@ -10,3 +10,4 @@
 3. 相关配置有问题，如xorg配合的文件xorg.conf
 
 **查看进程**：进程树：`pstree`
+![pic](/home/steven/Desktop/111.png)
