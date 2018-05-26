@@ -6,4 +6,6 @@
 此时，Python默认版本即修改为3.5
 
 # Python2，Python3版本直接使用
-使用Python时，不适用`python`指令，而是加上版本
+使用Python时，不适用`python`指令，而是加上版本号，例如：
+* Python2.7：`python2`或`python2.7`
+* Python3 ：`python3`或`python3.*`
