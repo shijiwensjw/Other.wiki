@@ -9,3 +9,8 @@
 使用Python时，不适用`python`指令，而是加上版本号，例如：
 * Python2.7：`python2`或`python2.7`
 * Python3 ：`python3`或`python3.*`
+
+# tensorflow匹配Python版本,默认安装在相对应的Python的目录下
+如:
+* tensorflow 0.11 对应Python2, 其安装在 `usr/local/lib/Python2.7/` 目录下
+* tensorflow r1.6 对应Python3, 根据选择后的Python版本,其安装在 `usr/local/lib/Python3.5/` 目录下
