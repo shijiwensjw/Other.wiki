@@ -16,3 +16,5 @@
 * tensorflow r1.6 对应Python3, 根据选择后的Python版本,其安装在 `usr/local/lib/Python3.5/` 目录下
 
 ## 和Python相关的基本都是如上类似tensorflow,比如还有 ipython, jupter
+
+# tensorflow
